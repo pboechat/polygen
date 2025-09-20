@@ -1,0 +1,134 @@
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 0 1rem 2rem;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+.page {
+    max-width: 840px;
+    margin: 2rem auto;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.site-header .logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    image-rendering: -webkit-optimize-contrast;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0 auto;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 1rem;
+}
+
+.formats label {
+    margin-right: 1rem;
+}
+
+button {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.result {
+    margin-top: 2rem;
+}
+
+.error {
+    color: #b91c1c;
+    font-weight: 600;
+}
+
+footer {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+textarea {
+    width: 100%;
+}
+
+.viewer-section {
+    margin-top: 2.5rem;
+    border-top: 1px solid #333;
+    padding-top: 1.5rem;
+}
+
+.viewer-container {
+    width: 100%;
+    height: 420px;
+    background: #1e1e1e;
+    border: 1px solid #222;
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: stretch;
+}
+
+#viewerCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    outline: none;
+}
+
+.preview-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.note {
+    font-size: 0.875rem;
+    color: #666;
+    margin-top: 0.5rem;
+}
+
+.controls-hint {
+    margin-top: 0.75rem;
+    background: #111;
+    border: 1px solid #222;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    color: #bbb;
+    line-height: 1.3;
+}

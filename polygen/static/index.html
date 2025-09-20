@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>polygen</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script defer src="/static/app.js"></script>
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <img src="/static/cube.png" alt="polygen logo" class="logo" />
+      <h1>polygen</h1>
+    </header>
+    <form id="generateForm">
+      <label>Prompt<br />
+        <textarea name="prompt" rows="3" placeholder="a low-poly sword" required></textarea>
+      </label>
+      <fieldset class="formats">
+        <legend>Output Format</legend>
+        <label><input type="checkbox" name="format_glb" /> GLB</label>
+        <label><input type="checkbox" name="format_gltf" checked /> GLTF</label>
+        <label><input type="checkbox" name="format_obj" /> OBJ</label>
+      </fieldset>
+      <label><input type="checkbox" name="tangents" /> Generate tangents</label>
+      <label>Timeout (s): <input type="number" name="timeout" value="600" min="1" max="1800" /></label>
+      <button id="submitBtn" type="submit">Generate</button>
+      <div id="status" class="result"></div>
+      <div id="viewerSection" class="viewer-section" hidden>
+        <h2>Preview</h2>
+        <div id="viewerContainer" class="viewer-container">
+          <canvas id="viewerCanvas"></canvas>
+        </div>
+        <div class="preview-actions">
+          <button id="downloadBtn" type="button" disabled>Download</button>
+          <button id="resetBtn" type="button">Reset</button>
+          <button id="autoRotateBtn" type="button">Auto-Rotate: Off</button>
+        </div>
+        <p class="note" id="assetNote"></p>
+        <div id="controlsHint" class="controls-hint" hidden>
+          <strong>Controls:</strong> Left-drag: orbit - Middle / Wheel: zoom - Right-drag: pan - Double-click: frame
+        </div>
+      </div>
+    </form>
+  </div>
+</body>
+
+</html>

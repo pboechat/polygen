@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polygen"
+version = "0.1.0"
+description = "Generate low-poly 3D models from text descriptions using an LLM server."
+authors = [{ name="Your Name", email="you@example.com" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "httpx>=0.27.0",
+    "pygltflib>=1.16.5",
+    "numpy>=1.23",
+    "jsonschema>=4.19.0",
+]
+
+[project.scripts]
+polygen = "polygen.app:main"
+polygen-webapp = "polygen.webapp:main"
+
+[project.optional-dependencies]
+web = [
+    "fastapi>=0.111.0",
+    "uvicorn>=0.30.0",
+    "python-multipart>=0.0.9",
+]
